@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Allergy Scanner</title>
+    <style>
+        body {
+            font-family: Arial;
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            background: #f7f7f7;
+        }
+
+        textarea, input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .safe {
+            color: green;
+            font-weight: bold;
+        }
+
+        .danger {
+            color: red;
+            font-weight: bold;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🥗 Allergy Scanner</h1>
+
+<div class="card">
+
+    <h3>Your Allergies</h3>
+    <textarea id="allergies" placeholder="milk, peanuts, gluten"></textarea>
+
+    <h3>Barcode</h3>
+    <input id="barcode" placeholder="Enter barcode number">
+
+    <button onclick="lookupProduct()">Check Food</button>
+
+</div>
+
+<div class="card">
+    <h3>Product</h3>
+    <div id="productName"></div>
+
+    <h3>Ingredients</h3>
+    <div id="ingredients"></div>
+
+    <h2 id="result"></h2>
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
