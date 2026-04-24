@@ -1,2 +1,2 @@
 # Allergy-Scanner
-This is a Allergy Scanner that will scan the Bar code on food items and tell you the ingrediants.
+This is a website where you can put a Barcode number into the search bar, and it will tell you the ingredients.
